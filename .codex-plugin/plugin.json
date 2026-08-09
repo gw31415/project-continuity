@@ -1,0 +1,24 @@
+{
+  "name": "project-continuity",
+  "version": "0.1.0",
+  "description": "Create and operate concise project guidance, durable design, rolling execution plans, and detailed archival commits.",
+  "author": {
+    "name": "Project Continuity Contributors"
+  },
+  "license": "MIT",
+  "keywords": ["agents-md", "design-docs", "exec-plans", "git", "project-workflow"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Project Continuity",
+    "shortDescription": "Keep project context useful from first plan to commit",
+    "longDescription": "Bootstrap and maintain AGENTS.md, DESIGN.md, and rolling PLANS.md files, then archive verified work in detailed Conventional Commit history without accumulating completed-plan context.",
+    "developerName": "Project Continuity Contributors",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "Start this repository with durable guidance, design, and a rolling plan.",
+      "Update the design and remaining execution plan for this decision.",
+      "Archive this verified slice in a detailed commit and prune the plan."
+    ]
+  }
+}

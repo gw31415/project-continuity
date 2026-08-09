@@ -1,0 +1,72 @@
+<type>[optional scope][optional !]: <imperative description>
+
+Context
+
+- Previous state and reason for this work:
+- Relevant constraints:
+
+Problem
+
+- Observable limitation and affected workflow:
+- Confirmed cause, if established:
+
+Decision
+
+- Chosen approach and rationale:
+- Invariants and material alternatives:
+
+Archived plan slice
+
+- Goal:
+- Acceptance satisfied:
+- Planned steps implemented:
+- Active-plan context removed by this commit:
+
+Implementation
+
+- Semantic change group
+  - Repository-relative paths and symbols:
+  - How it works:
+  - Invariant preserved:
+
+Behavioral changes
+
+- Before:
+- After:
+- Intentionally unchanged:
+
+Deviations and discoveries
+
+- Plan deviation and rationale:
+- Material discovery and evidence:
+
+Compatibility and migration
+
+- Backward compatibility:
+- Migration or deployment order:
+- Rollback:
+
+Testing and verification
+
+- `<exact final command>` — <actual result>
+
+Outcomes and retrospective
+
+- Result against the slice purpose:
+- Gaps, follow-ups, and lessons:
+
+Remaining plan
+
+- Work retained in the active plan, or: No active plan remains
+
+Documentation
+
+- Persistent documentation updated and why:
+
+Risks and references
+
+- Known risks or unverified environments:
+- Real issue, PR, ADR, or related commit references:
+
+<For breaking changes only:>
+BREAKING CHANGE: <impact and required migration>
